@@ -8,4 +8,4 @@
 
 [第二个=>字符串实现](https://www.cnblogs.com/etoah/p/5460441.html)
 
-3. controll[客人] inject[菜名] injector[注入器]
+3. controller[客人] inject[菜名] injector[注入器]
