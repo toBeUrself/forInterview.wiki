@@ -7,3 +7,5 @@
 [第一个=>对象实现](http://www.cnblogs.com/leonwang/p/5178551.html)
 
 [第二个=>字符串实现](https://www.cnblogs.com/etoah/p/5460441.html)
+
+3. controll[客人] inject[菜名] injector[注入器]
